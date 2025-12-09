@@ -1,0 +1,20 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+description = "My own CLI agent inspired by Kimi CLI"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=2.8.1",
+    "prompt-toolkit>=3.0.52",
+    "pydantic>=2.12.4",
+    "rich>=14.2.0",
+    "typer>=0.9.0",
+]
+
+[project.scripts]
+# 这一行非常重要，它告诉系统 'my-agent' 命令对应哪个 Python 函数
+my-agent = "my_agent.cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

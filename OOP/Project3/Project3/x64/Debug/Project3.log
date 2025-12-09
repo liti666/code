@@ -1,0 +1,4 @@
+﻿  源.cpp
+D:\code\OOP\Project3\源.cpp(159,17): warning C4566: 由通用字符名称“\u2705”表示的字符不能在当前代码页(936)中表示出来
+D:\code\OOP\Project3\源.cpp(161,17): warning C4566: 由通用字符名称“\u274C”表示的字符不能在当前代码页(936)中表示出来
+  Project3.vcxproj -> D:\code\OOP\Project3\x64\Debug\Project3.exe

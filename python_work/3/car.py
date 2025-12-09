@@ -1,0 +1,11 @@
+cars=['bmw','audi','toyota','subaru']
+cars.sort()
+cars.sort(reverse=True)
+print(cars)
+print('here is the sorted list:')
+print(sorted(cars,reverse=True))
+print(cars)
+cars.reverse()
+print(cars)
+length=len(cars)
+print(length)
